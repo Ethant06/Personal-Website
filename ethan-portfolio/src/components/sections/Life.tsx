@@ -27,7 +27,9 @@ function CollectionBlock({ collection }: { collection: LifeCollection }) {
       <Reveal>
         <h3>{collection.title}</h3>
         {collection.description ? (
-          <p className="mt-3 text-pretty">{collection.description}</p>
+          <p className="mt-3 text-pretty" data-nosnippet>
+            {collection.description}
+          </p>
         ) : null}
       </Reveal>
       <Reveal
