@@ -89,7 +89,10 @@ export const portfolio = {
         "Pydantic",
         "OpenStreetMap",
         "OSMnx",
-        "SQLAlchemy"
+        "SQLAlchemy",
+        "Figma",
+        "MCP",
+        "pgrouting",
       ],
 
       github: "https://github.com/Ethant06/PathWise",
@@ -123,6 +126,7 @@ export const portfolio = {
         "SQLAlchemy",
         "HTML/CSS/JavaScript",
         "CI/CD",
+        "shadcn-ui",
       ],
 
       github: "https://github.com/Ethant06/AI-Assistant-Chrome-Extension",
