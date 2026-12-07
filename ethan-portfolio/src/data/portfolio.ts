@@ -4,8 +4,26 @@ export const portfolio = {
 
   experience: [
     {
+      id: "eat-together",
+      role: "Software Engineer",
+      organization: "Eat Together",
+      location: "Seattle, WA",
+      startDate: "November 2026",
+      endDate: "Present"
+    },
+
+    {
+      id: "husky-coding-project",
+      role: "Software Developer",
+      organization: "UW Husky Coding Project",
+      location: "Seattle, WA",
+      startDate: "September 2026",
+      endDate: "Present"
+    },
+
+    {
       id: "uw-advancement",
-      role: "IT HelpDesk Student Technician",
+      role: "IT & Automation Intern",
       organization: "University of Washington Advancement",
       location: "Seattle, WA",
       startDate: "August 2026",
@@ -14,7 +32,7 @@ export const portfolio = {
 
     {
       id: "bagheri-lab",
-      role: "Undergraduate Machine Learning Researcher",
+      role: "Research Software Developer",
       organization: "Bagheri Lab",
       institution: "University of Washington",
       location: "Seattle, WA",
