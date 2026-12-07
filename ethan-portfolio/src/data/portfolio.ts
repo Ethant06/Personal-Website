@@ -70,6 +70,37 @@ export const portfolio = {
 
   projects: [
     {
+      id: "pathwise-uw",
+      title: "PathWise - DubHacks Winning Project",
+      year: "2026",
+
+      description:
+        "A full-stack safe-navigation mobile app in React Native and FastAPI that computes optimal nighttime walking routes across UW using spatial and safety open-source data. Interviewed by UW Purple. Currently building V2 and soon collaborating with UW-IT engineers to integrate a RAG pipeline into the user app with UW's AI agent, designing a privacy-filtering backend gateway to deliver campus transportation services and safety guidance for students.",
+
+      technologies: [
+        "Python",
+        "TypeScript",
+        "JavaScript",
+        "React Native",
+        "Expo",
+        "FastAPI",
+        "Alembic",
+        "PostgreSQL",
+        "Pydantic",
+        "OpenStreetMap",
+        "OSMnx",
+        "SQLAlchemy"
+      ],
+
+      github: "https://github.com/Ethant06/PathWise",
+      image: "/pathwise-thumbnail.png",
+      imageWidth: 1920,
+      imageHeight: 1080,
+
+      featured: true,
+    },
+
+    {
       id: "knowledge-base",
       title: "RAG-Powered Research Knowledge App w/ Chrome Extension",
       year: "2026",
@@ -87,7 +118,11 @@ export const portfolio = {
         "pgvector",
         "OpenAI",
         "Chrome Extension",
-        "Tailwind CSS"
+        "Tailwind CSS",
+        "Pydantic",
+        "SQLAlchemy",
+        "HTML/CSS/JavaScript",
+        "CI/CD",
       ],
 
       github: "https://github.com/Ethant06/AI-Assistant-Chrome-Extension",
@@ -110,9 +145,10 @@ export const portfolio = {
         "Python",
         "PyTorch",
         "torchvision",
-        "numpy",
+        "NumPy",
         "scikit-learn",
-        "matplotlib"
+        "matplotlib",
+        "Docker"
       ],
 
       github: "https://github.com/Ethant06/Cell-Classification",
