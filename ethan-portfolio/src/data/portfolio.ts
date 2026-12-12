@@ -14,7 +14,7 @@ export const portfolio = {
 
     {
       id: "husky-coding-project",
-      role: "Software Developer",
+      role: "Backend Software Developer",
       organization: "UW Husky Coding Project",
       location: "Seattle, WA",
       startDate: "September 2026",
@@ -23,7 +23,7 @@ export const portfolio = {
 
     {
       id: "uw-advancement",
-      role: "IT & Automation Intern",
+      role: "IT Student Assistant",
       organization: "University of Washington Advancement",
       location: "Seattle, WA",
       startDate: "August 2026",
